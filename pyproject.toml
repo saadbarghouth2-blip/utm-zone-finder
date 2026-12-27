@@ -1,0 +1,18 @@
+[build-system]
+requires=["setuptools>=77"]
+build-backend="setuptools.build_meta"
+
+[project]
+name="utm-zone-finder"
+version="1.0.0"
+description="Find WGS 84 UTM zone, hemisphere, latitude band and EPSG code, including Norway and Svalbard exceptions."
+readme="README.md"
+requires-python=">=3.11"
+license="MIT"
+dependencies=[]
+
+[project.scripts]
+"utm-zone-finder"="utm_zone_finder.cli:main"
+
+[tool.setuptools.packages.find]
+include=["utm_zone_finder*"]
